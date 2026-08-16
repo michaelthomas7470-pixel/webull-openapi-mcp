@@ -38,7 +38,10 @@ See [DISCLAIMER.md](DISCLAIMER.md) for the full disclaimer.
 
 ## Example Prompts
 
-Here are some prompts you can use with your AI assistant:
+Here are some prompts you can use with your AI assistant. For a full
+system prompt that turns your assistant into a screening + trading agent
+with built-in risk guardrails, see
+[docs/AGENTIC_TRADING_PROMPT.md](docs/AGENTIC_TRADING_PROMPT.md).
 
 **Market Data**
 - Show me AAPL's daily bars for the last 5 days
